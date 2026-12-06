@@ -2,6 +2,12 @@
 
 ### Тема: Расчитать объем потребляемой датацентром электроэнергии в зависимости от оборудования в нем. Услуги - виды устройств (серверы, коммутаторы, СХД и тд), заявка - расчет потреблямой мощности с учетом охлаждения для датацентра со списком оборудования
 
+REST API каталога оборудования датацентра на Go и Gin. Сервис хранит мощность и тепловыделение устройств, поддерживает публикацию карточек с фото и видео, фильтрацию, лайки и удаление собственных карточек. Используются PostgreSQL, GORM, MinIO, JWT и Redis.
+
+- [Демонстрационная версия PWA](https://ugryum1.github.io/Datacenter-power-frontend/) — гостевой просмотр с mock-данными.
+- [Репозиторий фронтенда](https://github.com/ugryum1/Datacenter-power-frontend).
+- [Репозиторий бэкенда](https://github.com/ugryum1/Datacenter-power-backend).
+
 ## API
 
 Запуск: `docker compose up -d`, `go run ./cmd/migrate`, `go run ./cmd/datacenter-power`. Все методы под `http://localhost:8080/api`. Swagger: `http://localhost:8080/swagger/index.html`.
